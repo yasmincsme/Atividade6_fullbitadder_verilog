@@ -1,0 +1,58 @@
+#! /usr/bin/vvp
+:ivl_version "11.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/system.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi";
+S_0x59ce456e5ee0 .scope module, "fullbitadder_half" "fullbitadder_half" 2 1;
+ .timescale 0 0;
+    .port_info 0 /OUTPUT 1 "SUM";
+    .port_info 1 /OUTPUT 1 "carry";
+    .port_info 2 /INPUT 1 "A";
+    .port_info 3 /INPUT 1 "B";
+    .port_info 4 /INPUT 1 "CIN";
+L_0x59ce456f79e0 .functor OR 1, L_0x59ce456f75f0, L_0x59ce456f7800, C4<0>, C4<0>;
+o0x77e7bd03a018 .functor BUFZ 1, C4<z>; HiZ drive
+v0x59ce456f6f40_0 .net "A", 0 0, o0x77e7bd03a018;  0 drivers
+o0x77e7bd03a048 .functor BUFZ 1, C4<z>; HiZ drive
+v0x59ce456f7000_0 .net "B", 0 0, o0x77e7bd03a048;  0 drivers
+o0x77e7bd03a198 .functor BUFZ 1, C4<z>; HiZ drive
+v0x59ce456f70d0_0 .net "CIN", 0 0, o0x77e7bd03a198;  0 drivers
+v0x59ce456f71d0_0 .net "SUM", 0 0, L_0x59ce456f7950;  1 drivers
+v0x59ce456f72a0_0 .net "carry", 0 0, L_0x59ce456f79e0;  1 drivers
+v0x59ce456f7390_0 .net "w0", 0 0, L_0x59ce456f7770;  1 drivers
+v0x59ce456f7480_0 .net "w1", 0 0, L_0x59ce456f75f0;  1 drivers
+v0x59ce456f7520_0 .net "w2", 0 0, L_0x59ce456f7800;  1 drivers
+S_0x59ce456e6070 .scope module, "u0" "halfadder" 2 6, 3 1 0, S_0x59ce456e5ee0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /OUTPUT 1 "carry";
+    .port_info 3 /OUTPUT 1 "SUM";
+L_0x59ce456f75f0 .functor AND 1, o0x77e7bd03a018, o0x77e7bd03a048, C4<1>, C4<1>;
+L_0x59ce456f7770 .functor XOR 1, o0x77e7bd03a018, o0x77e7bd03a048, C4<0>, C4<0>;
+v0x59ce456abcf0_0 .net "A", 0 0, o0x77e7bd03a018;  alias, 0 drivers
+v0x59ce456f6620_0 .net "B", 0 0, o0x77e7bd03a048;  alias, 0 drivers
+v0x59ce456f66e0_0 .net "SUM", 0 0, L_0x59ce456f7770;  alias, 1 drivers
+v0x59ce456f67b0_0 .net "carry", 0 0, L_0x59ce456f75f0;  alias, 1 drivers
+S_0x59ce456f6920 .scope module, "u1" "halfadder" 2 7, 3 1 0, S_0x59ce456e5ee0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /OUTPUT 1 "carry";
+    .port_info 3 /OUTPUT 1 "SUM";
+L_0x59ce456f7800 .functor AND 1, o0x77e7bd03a198, L_0x59ce456f7770, C4<1>, C4<1>;
+L_0x59ce456f7950 .functor XOR 1, o0x77e7bd03a198, L_0x59ce456f7770, C4<0>, C4<0>;
+v0x59ce456f6b90_0 .net "A", 0 0, o0x77e7bd03a198;  alias, 0 drivers
+v0x59ce456f6c50_0 .net "B", 0 0, L_0x59ce456f7770;  alias, 1 drivers
+v0x59ce456f6d40_0 .net "SUM", 0 0, L_0x59ce456f7950;  alias, 1 drivers
+v0x59ce456f6e10_0 .net "carry", 0 0, L_0x59ce456f7800;  alias, 1 drivers
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "fullbitadder_half.v";
+    "halfadder.v";

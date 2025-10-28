@@ -1,0 +1,93 @@
+$date
+	Tue Oct 28 14:54:07 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module fullbitadder_half_tb $end
+$var wire 1 ! carry $end
+$var wire 1 " SUM $end
+$var reg 1 # A $end
+$var reg 1 $ B $end
+$var reg 1 % CIN $end
+$scope module UUT $end
+$var wire 1 # A $end
+$var wire 1 $ B $end
+$var wire 1 % CIN $end
+$var wire 1 ! carry $end
+$var wire 1 & w2 $end
+$var wire 1 ' w1 $end
+$var wire 1 ( w0 $end
+$var wire 1 " SUM $end
+$scope module u0 $end
+$var wire 1 # A $end
+$var wire 1 $ B $end
+$var wire 1 ( SUM $end
+$var wire 1 ' carry $end
+$upscope $end
+$scope module u1 $end
+$var wire 1 % A $end
+$var wire 1 ( B $end
+$var wire 1 " SUM $end
+$var wire 1 & carry $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+x(
+x'
+x&
+x%
+x$
+x#
+x"
+x!
+$end
+#10000
+0!
+0&
+0"
+0'
+0(
+0%
+0$
+0#
+#20000
+1"
+1%
+#30000
+1(
+0%
+1$
+#40000
+1!
+1&
+0"
+1%
+#50000
+0!
+0&
+1"
+0%
+0$
+1#
+#60000
+1!
+1&
+0"
+1%
+#70000
+0&
+1'
+0(
+0%
+1$
+#80000
+1"
+1%
+#90000
